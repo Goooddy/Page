@@ -13,6 +13,7 @@ import { GENRES } from './auth';
 import { EXISTING_EMAIL } from './auth';
 import { signOutAll } from '../data/reset';
 import { DEMO_ACCOUNTS, DEMO_PASSWORD } from '../data/demoAccounts';
+import legal from '../data/legal.json';
 
 const THEME_LABEL: Record<Theme, string> = { system: 'Match my phone', light: 'Light', dark: 'Dark' };
 
@@ -348,8 +349,10 @@ export function About() {
             <span className="t-caption c-tertiary tc">Version 1.0.0 (build 42)</span>
           </div>
           <SettingsRow label="Content rules" onClick={() => nav.push('content-rules')} />
-          <SettingsRow label="Terms of service" onClick={() => nav.push('terms')} />
+          <SettingsRow label="Terms of use" onClick={() => nav.push('terms')} />
           <SettingsRow label="Privacy policy" onClick={() => nav.push('privacy')} />
+          <SettingsRow label="Disclaimer" onClick={() => nav.push('disclaimer')} />
+          <SettingsRow label="Platform governance" onClick={() => nav.push('governance')} />
           <SettingsRow label="Open-source licences" />
           <SettingsRow label="Contact support" onClick={() => nav.push('contact-support')} />
         </div>
@@ -388,28 +391,49 @@ export const ContentRules = () => (
   ]} />
 );
 
-export const Terms = () => (
-  <DocScreen title="Terms of service" intro="Plain-language summary of each section sits first; the binding text underneath is supplied by Legal and is not drafted here." sections={[
-    ['Your account', 'You need an account to read or post. One person, one account. You’re responsible for what’s posted from it. You must be old enough to hold an account where you live.'],
-    ['What you post', 'You keep ownership of what you write. You give Page234 permission to show it inside the app to the people who can see that bookclub. You can delete your messages while a bookclub is open, and you can delete your account at any time.'],
-    ['What we don’t host', 'Page234 does not host, sell or distribute books. A bookclub names what it is reading; that is all.'],
-    ['Bookclubs and moderation', 'A bookclub’s admin decides who joins and can remove members. The admin can close the bookclub, which makes it read-only for everyone until they reopen it. If the admin leaves, the role passes to another member; a bookclub is deleted when its last member leaves. The Page234 team can remove content or accounts that break the content rules.'],
-    ['Premium', 'Premium is billed through the App Store or Play Store and renews every 30 days until cancelled. Cancel in your store account. Refunds follow the store’s policy, not ours.'],
-    ['Ending your account', 'You can delete your account at any time from Account settings. We may close an account that repeatedly breaks the content rules.'],
-    ['Changes to these terms', 'If these terms change in a way that affects you, you’ll be told in the app before the change takes effect.'],
-  ]} />
-);
+type LegalBlock = [kind: 'p' | 'h' | 'ol' | 'al' | 'ul', content: string | string[]];
+type LegalSection = { title: string; blocks: LegalBlock[] };
 
-export const Privacy = () => (
-  <DocScreen title="Privacy policy" intro="What Page234 collects, why, and what it never does. Legal supplies the binding text; this is the version a person can actually read." sections={[
-    ['What we collect', 'Your email address, your username, the bookclubs you join, and what you post in them. Basic device information so the app works on your phone and network.'],
-    ['What we don’t collect', 'No contacts, no location, no photos. Page234 does not allow image uploads anywhere except your profile avatar, which is chosen from a set we provide.'],
-    ['Who can see what you post', 'Messages in a public bookclub are visible to anyone who opens it. Messages in a private bookclub are visible only to its members. Reports go to Page234 moderators and no one else.'],
-    ['Notifications', 'We send notifications only for the categories you leave switched on in Notification settings. We do not send marketing pushes.'],
-    ['Keeping your data', 'Delete your account and your messages go with it. Some records are kept where the law requires it; the retention period belongs in the binding text.'],
-    ['Your choices', 'You can change your username, choose what notifications you receive, and delete your account, all from Profile.'],
-  ]} />
-);
+/** Marks up **bold** and __italic__ runs; line breaks stay as typed. */
+const rich = (text: string) => text.split(/(\*\*.+?\*\*|__.+?__)/s).map((part, i) =>
+  part.startsWith('**') ? <b key={i}>{part.slice(2, -2)}</b> : part.startsWith('__') ? <i key={i}>{part.slice(2, -2)}</i> : part);
+
+/** Shows one of the documents Legal supplied, word for word (src/data/legal.json). */
+function LegalScreen({ title, sections }: { title: string; sections: LegalSection[] }) {
+  return (
+    <div className="screen">
+      <AppBar title={title} />
+      <div className="screen-body">
+        <div className="col legal" style={{ padding: '16px 16px 32px' }}>
+          {sections.map((s, i) => (
+            <div key={i} className="col">
+              {s.title && <SectionHeader title={s.title} />}
+              <div className="col t-body-s c-tertiary" style={{ gap: 8 }}>
+                {s.blocks.map(([kind, content], j) => {
+                  if (typeof content === 'string') {
+                    return kind === 'h' ? <h3 key={j} className="t-label-l c-primary">{content}</h3> : <p key={j}>{rich(content)}</p>;
+                  }
+                  const List = kind === 'ul' ? 'ul' : 'ol';
+                  return (
+                    <List key={j} className={`${kind} ${content.length > 9 ? 'long' : ''}`}>
+                      {content.map((item, k) => <li key={k} className={item.startsWith('**') ? 'lead' : ''}>{rich(item)}</li>)}
+                    </List>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const LEGAL = legal as unknown as Record<'terms' | 'privacy' | 'disclaimer' | 'governance', LegalSection[]>;
+export const Terms = () => <LegalScreen title="Terms of use" sections={LEGAL.terms} />;
+export const Privacy = () => <LegalScreen title="Privacy policy" sections={LEGAL.privacy} />;
+export const Disclaimer = () => <LegalScreen title="Disclaimer" sections={LEGAL.disclaimer} />;
+export const Governance = () => <LegalScreen title="Platform governance" sections={LEGAL.governance} />;
 
 /* ——— Contact support ——— */
 const TOPICS = ['Billing and payments', 'A bookclub or its admin', 'Someone’s behaviour', 'Something is broken', 'Account and sign-in', 'Something else'];

@@ -1,0 +1,517 @@
+{
+  "disclaimer": [
+    { "title": "", "blocks": [
+      ["p", "**Last updated:** [date to be added]"],
+      ["p", "**Website:** www.page234.com (the \"Site\")\n**Mobile Application:** Page 234 (the \"App\")"]
+    ] },
+    { "title": "1. GENERAL INFORMATION DISCLAIMER", "blocks": [
+      ["p", "The information provided by **Page 234** (\"we,\" \"us,\" or \"our\") on the Site and our mobile application is for **general informational and entertainment purposes only**. All information is provided in good faith."],
+      ["p", "However, we make **no representation or warranty of any kind**, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Site or our mobile application."],
+      ["p", "**UNDER NO CIRCUMSTANCE** shall we have any liability to you for any loss or damage of any kind incurred as a result of the use of the Site or our mobile application or reliance on any information provided. Your use of the Site and our mobile application and your reliance on any information is **solely at your own risk**."]
+    ] },
+    { "title": "2. USER-GENERATED CONTENT DISCLAIMER", "blocks": [
+      ["p", "Page 234 is a **discussion and community platform** where users create, post, and participate in discussions about books, reading, and related topics."],
+      ["p", "We do **not** endorse, guarantee, or assume responsibility for the accuracy, completeness, or usefulness of any information, opinion, advice, or statement posted by users in discussion spaces, comments, or threads."],
+      ["ol", ["User-generated content reflects the views of the individual user, not Page 234", "We do not verify the accuracy of user posts", "We are not responsible for any loss or damage caused by reliance on user-generated content"]],
+      ["p", "If you see any content that you believe is inaccurate, misleading, or violates our policies, please report it to **support@page234.com**."]
+    ] },
+    { "title": "3. NO PROFESSIONAL ADVICE", "blocks": [
+      ["p", "The information provided on the Site and App, including book discussions, literary analysis, reading recommendations, and community conversations, is **not intended to constitute professional advice** of any kind, including but not limited to:"],
+      ["ol", ["Legal advice", "Financial or investment advice", "Medical or psychological advice", "Academic or scholarly advice"]],
+      ["p", "You should consult qualified professionals for advice tailored to your specific circumstances. **Do not disregard professional advice or delay seeking it** based on anything you read on Page 234."]
+    ] },
+    { "title": "4. FAIR DEALING / FAIR USE NOTICE", "blocks": [
+      ["p", "Page 234 permits users to quote short excerpts from copyrighted books for the purpose of **criticism, review, discussion, and comment** as permitted under:"],
+      ["ol", ["The **Nigerian Copyright Act 2022** (fair dealing)", "The **United States Copyright Act** (fair use)", "Similar provisions in other national copyright laws"]],
+      ["p", "Such quotations are permitted only within the limits described in our **Copyright Compliance Framework** (typically 50 words or one paragraph per post, with attribution). Any user who exceeds these limits or uses quoted material in a way that substitutes for the original work bears sole legal responsibility."],
+      ["p", "Page 234 does **not** grant any license or permission to reproduce copyrighted works beyond applicable fair dealing/fair use exceptions."]
+    ] },
+    { "title": "5. EXTERNAL LINKS DISCLAIMER", "blocks": [
+      ["p", "Our Site, App, or user posts may contain links to external websites or resources (subject to our External Link Policy). These links are provided for convenience and informational purposes only."],
+      ["p", "We have **no control over** and assume **no responsibility for** the content, privacy policies, or practices of any third-party websites. The inclusion of any link does not imply endorsement by Page 234."],
+      ["p", "You acknowledge and agree that Page 234 shall not be responsible or liable, directly or indirectly, for any damage or loss caused by or in connection with the use of or reliance on any such content, goods, or services available on or through any third-party websites."]
+    ] },
+    { "title": "6. NO ENDORSEMENT DISCLAIMER", "blocks": [
+      ["p", "Reference to any specific book, author, publisher, product, process, service, or other information does not constitute or imply endorsement, recommendation, or favoring by Page 234."],
+      ["p", "The views and opinions expressed by users, moderators, or third-party participants do not necessarily reflect the official policy or position of Page 234."]
+    ] },
+    { "title": "7. PLATFORM AVAILABILITY DISCLAIMER", "blocks": [
+      ["p", "We strive to keep the Site and App available and functioning properly. However, we do not guarantee that:"],
+      ["ol", ["The Site or App will be available at all times", "Access will be uninterrupted, timely, secure, or error-free", "Defects will be corrected", "The servers hosting the Site and App are free of viruses or other harmful components"]],
+      ["p", "We reserve the right to suspend, withdraw, or restrict the availability of all or any part of the Site or App for business, operational, or legal reasons without prior notice."]
+    ] },
+    { "title": "8. FAIRNESS AND ACCURACY DISCLAIMER", "blocks": [
+      ["p", "While we make reasonable efforts to ensure the accuracy of platform-generated content (e.g., official announcements, policies, and guidelines), we do not warrant that such content is error-free."],
+      ["p", "The platform operates on a **\"AS IS\"** and **\"AS AVAILABLE\"** basis, without any warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, non-infringement, or course of performance."]
+    ] },
+    { "title": "9. LIMITATION OF LIABILITY", "blocks": [
+      ["p", "To the fullest extent permitted by applicable law:"],
+      ["p", "Page 234, its affiliates, officers, directors, employees, agents, and licensors shall **not be liable** for any indirect, incidental, special, consequential, or punitive damages, including without limitation loss of profits, data, use, goodwill, or other intangible losses, resulting from:"],
+      ["ol", ["Your use or inability to use the Site or App", "Any conduct or content of any third party on the Site or App", "Any content obtained from the Site or App", "Unauthorized access, use, or alteration of your transmissions or content"]],
+      ["p", "In no event shall our total liability to you for all claims exceed the amount you have paid to us (if any) in the past three months, or one hundred Nigerian Naira (NGN 100), whichever is greater. Nothing in this disclaimer limits liability that cannot be limited under applicable law, including your mandatory consumer rights."]
+    ] },
+    { "title": "10. COPYRIGHT AND TRADEMARK DISCLAIMER", "blocks": [
+      ["p", "All book titles, author names, publisher names, and related intellectual property referenced on Page 234 are the property of their respective owners."],
+      ["p", "Reference to such intellectual property does not imply affiliation with, endorsement by, or sponsorship by the rights holders."],
+      ["p", "Page 234 respects intellectual property rights and expects its users to do the same. If you believe your copyrighted work has been used on the platform in a way that constitutes infringement, please follow the takedown procedures in our Copyright Compliance Framework by contacting copyright@page234.com."]
+    ] },
+    { "title": "11. CONTACT US", "blocks": [
+      ["p", "If you have any questions about this Disclaimer, please contact us:"],
+      ["p", "**Email:** legal@page234.com\n**Mail:**\nPage 234 Legal\nPlot 64, IBB Way\nLokoja, Kogi State\nNigeria"]
+    ] },
+    { "title": "12. CHANGES TO THIS DISCLAIMER", "blocks": [
+      ["p", "We may update this Disclaimer from time to time. The updated version will be indicated by an updated \"Last updated\" date. We encourage you to review this Disclaimer frequently to stay informed."]
+    ] }
+  ],
+  "privacy": [
+    { "title": "", "blocks": [
+      ["p", "**Last updated:** [date to be added]"],
+      ["p", "**Email:** privacy@page234.com\n**Mailing Address:** Page 234 Legal, Plot 64, IBB Way, Lokoja, Kogi State, Nigeria"]
+    ] },
+    { "title": "Introduction", "blocks": [
+      ["p", "This privacy notice for **Page 234** (\"Company,\" \"we,\" \"us,\" or \"our\") describes how and why we might collect, store, use, and/or share (\"process\") your information when you use our services (\"Services\"), including when you:"],
+      ["ol", ["Visit our website at **www.page234.com**", "Create an account or participate in discussion spaces", "Engage with us in other related ways, including customer support or events"]]
+    ] },
+    { "title": "Questions or concerns?", "blocks": [
+      ["p", "Reading this privacy notice will help you understand your privacy rights and choices. If you do not agree with our policies and practices, please do not use our Services. If you still have questions or concerns, please contact us at **privacy@page234.com**."]
+    ] },
+    { "title": "Summary of Key Points", "blocks": [
+      ["p", "This summary provides key points from our privacy notice. You can find more details by using the table of contents below."],
+      ["p", "**What personal information do we process?**\nWhen you visit, use, or navigate our Services, we may process personal information depending on how you interact with Page 234, the choices you make, and the features you use (e.g., account registration, discussion posts)."],
+      ["p", "**Do we process sensitive personal information?**\nNo. We do not process sensitive information (e.g., race, religion, health data, biometric data)."],
+      ["p", "**Do we receive information from third parties?**\nNo. We do not receive personal information from third parties."],
+      ["p", "**How do we process your information?**\nWe process your information to provide, improve, and administer our Services, communicate with you, ensure security and fraud prevention, and comply with the law. We process only when we have a valid legal reason."],
+      ["p", "**Do we share personal information?**\nWe may share information in specific situations (e.g., business transfers, legal compliance) and with specific third parties (e.g., hosting providers). We do not sell your personal information."],
+      ["p", "**How do we keep your information safe?**\nWe implement organizational and technical security measures. However, no transmission over the internet is 100% secure, so we cannot guarantee absolute security."],
+      ["p", "**What are your rights?**\nDepending on your location (e.g., Nigeria, EU, UK, California), you may have rights to access, correct, delete, or restrict processing of your personal information."],
+      ["p", "**How do you exercise your rights?**\nContact us at **privacy@page234.com** or submit a data subject access request through your account settings."]
+    ] },
+    { "title": "Table of Contents", "blocks": [
+      ["ol", ["What Information Do We Collect?", "How Do We Process Your Information?", "What Legal Bases Do We Rely On to Process Your Personal Information?", "When and With Whom Do We Share Your Personal Information?", "Do We Use Cookies and Other Tracking Technologies?", "How Long Do We Keep Your Information?", "How Do We Keep Your Information Safe?", "Do We Collect Information From Minors?", "What Are Your Privacy Rights?", "Controls for Do-Not-Track Features", "Do California Residents Have Specific Privacy Rights?", "Nigeria Data Protection Act 2023 (NDPA) Compliance", "Do We Make Updates to This Notice?", "How Can You Contact Us About This Notice?", "How Can You Review, Update, or Delete the Data We Collect From You?"]]
+    ] },
+    { "title": "1. What Information Do We Collect?", "blocks": [
+      ["h", "Personal Information You Disclose to Us"],
+      ["p", "**In Short:** We collect personal information that you voluntarily provide to us."],
+      ["p", "We collect personal information when you:"],
+      ["al", ["Register for an account", "Create or join discussion spaces", "Post comments, replies, or other content", "Subscribe to publisher or bookstore channels", "Contact us for support"]],
+      ["p", "**Personal information you provide may include:**"],
+      ["al", ["**Account information:** Username, email address, password (hashed, not stored in plain text)", "**Profile information:** Optional bio, profile picture, reading preferences", "**Discussion content:** Posts, comments, replies, and any text you submit", "**Commercial information:** If you subscribe to paid channels, we may collect billing information (processed by a third-party payment processor; we do not store full payment card details)", "**Communications:** Any information you provide when contacting support"]],
+      ["p", "**Sensitive Information:** We do **not** process sensitive personal information (e.g., race, religion, health, biometric data, political opinions)."],
+      ["p", "**Accuracy requirement:** You must provide true, complete, and accurate information and notify us of any changes."],
+      ["h", "Information Automatically Collected"],
+      ["p", "**In Short:** Some information, such as your IP address and device characteristics, is collected automatically when you visit our Services."],
+      ["p", "We automatically collect:"],
+      ["al", ["**Device information:** IP address, browser type, operating system, language preferences", "**Usage information:** Pages visited, time spent, features used, referring URLs", "**Location information:** Approximate location derived from IP address (not precise GPS)"]],
+      ["p", "This information is used for security, analytics, and platform improvement."],
+      ["h", "Information from Discussion Spaces"],
+      ["p", "**Important:** Any information you post in **public discussion spaces** is immediately visible to all users and may be indexed by search engines (e.g., Google). **Private spaces** offer limited visibility to invited members only but are not absolutely confidential. Do not share personal information you are not comfortable making public."]
+    ] },
+    { "title": "2. How Do We Process Your Information?", "blocks": [
+      ["p", "**In Short:** We process your information to provide, improve, and administer our Services, communicate with you, ensure security, and comply with law."],
+      ["p", "We process your personal information for the following reasons:"],
+      ["p", "**Account creation and authentication**\nTo create and manage your account"],
+      ["p", "**Delivering discussion services**\nTo enable you to post, read, and participate in discussions"],
+      ["p", "**Moderation and enforcement**\nTo enforce our Community Guidelines and Copyright Policy"],
+      ["p", "**Customer support**\nTo respond to your inquiries"],
+      ["p", "**Administrative communications**\nTo send important updates about terms, policies, or security"],
+      ["p", "**Security and fraud prevention**\nTo detect and prevent misuse of the platform"],
+      ["p", "**Analytics and improvement**\nTo understand how users interact with the platform and improve features"],
+      ["p", "**Legal compliance**\nTo comply with applicable laws (e.g., Nigeria Data Protection Act, DMCA takedowns)"],
+      ["p", "**What we do NOT do with your information:**"],
+      ["al", ["We do **not** sell your personal information to third parties.", "We do **not** use your information for targeted advertising (no ads on the platform).", "We do **not** share your information for marketing purposes without your consent."]]
+    ] },
+    { "title": "3. What Legal Bases Do We Rely On to Process Your Personal Information?", "blocks": [
+      ["p", "**In Short:** We only process your information when we have a valid legal reason under applicable law."],
+      ["h", "For Users in the EU, UK, or Switzerland (GDPR/UK GDPR)"],
+      ["p", "We rely on the following legal bases:"],
+      ["p", "**Consent**\nWhen you voluntarily provide information for a specific purpose (e.g., signing up for a newsletter). You can withdraw consent at any time."],
+      ["p", "**Performance of a Contract**\nTo provide our Services as described in our Terms of Service (e.g., enabling discussions)."],
+      ["p", "**Legitimate Interests**\nFor security, fraud prevention, analytics, and platform improvement, provided your rights do not override our interests."],
+      ["p", "**Legal Obligations**\nTo comply with laws (e.g., responding to court orders, copyright takedown notices)."],
+      ["p", "**Vital Interests**\nTo protect the safety of any person."],
+      ["h", "For Users in Canada (PIPEDA)"],
+      ["p", "We may process your information based on:"],
+      ["al", ["**Express consent** (e.g., when you explicitly agree)", "**Implied consent** (e.g., where consent is reasonably inferred from your actions)", "**Legitimate exceptions** (e.g., fraud investigation, legal requirements)"]],
+      ["h", "For Users in Nigeria (NDPA 2023)"],
+      ["p", "We comply with the Nigeria Data Protection Act 2023. Our lawful bases include:"],
+      ["ol", ["Consent", "Performance of a contract", "Legal obligations", "Legitimate interests of the data controller"]]
+    ] },
+    { "title": "4. When and With Whom Do We Share Your Personal Information?", "blocks": [
+      ["p", "**In Short:** We share information only in specific situations described below."],
+      ["p", "**Service Providers**\nWe share information with third-party vendors who help us operate the platform (e.g., cloud hosting, database management, email services). These providers are contractually bound to protect your information."],
+      ["p", "**Business Transfers**\nIf Page 234 is involved in a merger, acquisition, or sale of assets, your information may be transferred. You will be notified via email or prominent notice."],
+      ["p", "**Legal Compliance**\nWe may disclose information if required by law (e.g., subpoena, court order, copyright takedown notice)."],
+      ["p", "**Protection of Rights**\nWe may disclose information to enforce our Terms of Service, Copyright Policy, or to protect the safety of users."],
+      ["p", "**Affiliates**\nWe may share information with affiliates (parent company, subsidiaries) under common control, who must honor this privacy notice."],
+      ["p", "**Publisher/Business Partners**\nIf you are a publisher or bookstore channel operator, we may share limited information with your subscribers as necessary to operate the channel."],
+      ["p", "We do **not** sell your personal information to third parties."]
+    ] },
+    { "title": "5. Do We Use Cookies and Other Tracking Technologies?", "blocks": [
+      ["p", "**In Short:** Yes, we use cookies to improve your experience."],
+      ["p", "We use cookies and similar technologies (web beacons, pixels) to:"],
+      ["ol", ["Keep you logged in", "Remember your preferences", "Analyze usage patterns", "Enhance security"]],
+      ["p", "You can control cookies through your browser settings. Disabling cookies may affect certain features."],
+      ["p", "For more details, see our separate **Cookie Notice** (available on our website)."]
+    ] },
+    { "title": "6. How Long Do We Keep Your Information?", "blocks": [
+      ["p", "**In Short:** We keep your information for as long as your account is active, or as required by law."],
+      ["p", "We retain personal information for the following periods:"],
+      ["p", "**Account information**\nFor as long as your account remains active, plus 30 days after account deletion (for recovery purposes)"],
+      ["p", "**Discussion posts and comments**\nFor as long as your account is active, plus retained anonymously for platform analytics"],
+      ["p", "**Moderation records**\n2 years (to enforce repeat-infringer policies)"],
+      ["p", "**Transaction records (subscriptions)**\n7 years (for tax and accounting compliance under Nigerian law)"],
+      ["p", "**IP address logs**\n12 months (for security and fraud prevention)"],
+      ["p", "When we no longer have a legitimate business need to process your information, we will delete or anonymize it. If deletion is not possible (e.g., backup archives), we will securely isolate it from further processing."]
+    ] },
+    { "title": "7. How Do We Keep Your Information Safe?", "blocks": [
+      ["p", "**In Short:** We implement reasonable security measures, but no system is 100% secure."],
+      ["p", "We have implemented appropriate technical and organizational measures, including:"],
+      ["ol", ["Encryption of data in transit (TLS/SSL)", "Encrypted storage of passwords (hashed)", "Access controls limiting employee access", "Regular security reviews"]],
+      ["p", "**However:** No electronic transmission over the internet or storage technology can be guaranteed 100% secure. We cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not defeat our security. You use our Services at your own risk. Access the platform only from secure environments."]
+    ] },
+    { "title": "8. Do We Collect Information From Minors?", "blocks": [
+      ["p", "**In Short:** We do not knowingly collect data from children under **16 years of age**."],
+      ["p", "We do not knowingly solicit data from or market to children under 16. By using our Services, you represent that you are at least 16 years old."],
+      ["p", "If you are a parent or guardian and believe your child under 16 has provided us with personal information, please contact us at **privacy@page234.com**. Upon verification, we will deactivate the account and delete the information."],
+      ["p", "**Exception for Nigeria:** Under the Nigeria Data Protection Act 2023, a child (under 18) may consent to data processing with parental consent. We require all users under 18 to obtain parental permission."]
+    ] },
+    { "title": "9. What Are Your Privacy Rights?", "blocks": [
+      ["p", "**In Short:** Depending on your location, you may have rights to access, correct, delete, or restrict processing of your information."],
+      ["h", "General Rights"],
+      ["p", "You may:"],
+      ["ol", ["**Access** your personal information", "**Correct** inaccurate information", "**Delete** your account and associated data", "**Restrict or object** to certain processing", "**Request data portability** (receive a copy in a machine-readable format)", "**Withdraw consent** at any time (without affecting prior lawful processing)"]],
+      ["h", "For EU Users (GDPR)"],
+      ["p", "If you are located in the European Economic Area (EEA), you have the right to lodge a complaint with your local data protection supervisory authority."],
+      ["p", "Contact details for all EU data protection authorities can be found at:\n**https://edpb.europa.eu/about-edpb/about-edpb/members_en**"],
+      ["h", "For UK Users (UK GDPR)"],
+      ["p", "If you are located in the United Kingdom, you have the right to lodge a complaint with the Information Commissioner's Office (ICO), the UK's supervisory authority."],
+      ["ol", ["**Website:** https://ico.org.uk", "**Online complaint form:** https://ico.org.uk/make-a-complaint", "**Telephone:** 0303 123 1113", "**Postal address:** Information Commissioner's Office, Wycliffe House, Water Lane, Wilmslow, Cheshire, SK9 5AF"]],
+      ["p", "__Please note that the ICO expects you to raise your concern with us first and give us a reasonable opportunity to respond before contacting them.__"],
+      ["h", "For Swiss Users"],
+      ["p", "If you are located in Switzerland, you have the right to lodge a complaint with the Federal Data Protection and Information Commissioner (FDPIC)."],
+      ["p", "Contact details: **https://www.edoeb.admin.ch/edoeb/en/home.html**"],
+      ["h", "For Nigerian Users (NDPA 2023)"],
+      ["p", "If you are located in Nigeria, you have the right to lodge a complaint with the Nigeria Data Protection Commission (NDPC)."],
+      ["p", "Contact details: **https://ndpc.gov.ng**"],
+      ["h", "For Canadian Users (PIPEDA)"],
+      ["p", "If you are located in Canada, you have the right to lodge a complaint with the Office of the Privacy Commissioner of Canada (OPC)."],
+      ["p", "Contact details: **https://www.priv.gc.ca/en**"],
+      ["h", "Account Deletion"],
+      ["p", "To delete your account:"],
+      ["ul", ["Go to **Account Settings → Delete Account**, or", "Contact **privacy@page234.com**"]],
+      ["p", "Upon deletion, we will remove your information from active databases within 30 days. Some information may be retained for legal compliance (e.g., tax records, fraud prevention)."],
+      ["h", "Exercising Your Rights"],
+      ["p", "To exercise any of your privacy rights, please contact us at **privacy@page234.com** or submit a request through your account settings. We will respond to all legitimate requests within **30 days** (or as required by applicable law)."]
+    ] },
+    { "title": "10. Controls for Do-Not-Track Features", "blocks": [
+      ["p", "**In Short:** We do not currently respond to Do-Not-Track (DNT) signals."],
+      ["p", "Most browsers include a DNT feature. No uniform technology standard for DNT has been finalized. As such, we do not currently respond to DNT signals. If a standard is adopted that we must follow, we will update this notice."]
+    ] },
+    { "title": "11. Do California Residents Have Specific Privacy Rights?", "blocks": [
+      ["p", "**In Short:** Yes, California residents have specific rights under the CCPA and Shine the Light law."],
+      ["h", "Shine the Light (California Civil Code Section 1798.83)"],
+      ["p", "California residents may request, once per year and free of charge, information about categories of personal information we disclosed to third parties for direct marketing purposes in the preceding calendar year. We do not disclose personal information for direct marketing purposes, so no such information exists."],
+      ["h", "CCPA (California Consumer Privacy Act)"],
+      ["p", "If you are a California resident, you have the right to:"],
+      ["ol", ["Know what personal information we collect, use, and disclose", "Request deletion of your personal information", "Opt out of the \"sale\" of your personal information (we do not sell your data)", "Non-discrimination for exercising your rights"]],
+      ["p", "To exercise your California rights, contact us at **privacy@page234.com** or through your account settings."],
+      ["h", "Minors Under 18 (California)"],
+      ["p", "If you are under 18, reside in California, and have a registered account, you may request removal of content you publicly posted. Contact us with your account email and a statement that you reside in California. We will remove the content from public view, but it may persist in backups."]
+    ] },
+    { "title": "12. Nigeria Data Protection Act 2023 (NDPA) Compliance", "blocks": [
+      ["p", "**In Short:** Page 234 complies with Nigerian data protection law."]
+    ] },
+    { "title": "13. Do We Make Updates to This Notice?", "blocks": [
+      ["p", "**In Short:** Yes, we will update this notice as necessary."],
+      ["p", "We may update this privacy notice from time to time. The updated version will be indicated by an updated \"Last updated\" date. If we make material changes, we will notify you by:"],
+      ["ol", ["Posting a prominent notice on the platform, or", "Sending an email to the address associated with your account"]],
+      ["p", "We encourage you to review this notice frequently."]
+    ] },
+    { "title": "14. How Can You Contact Us About This Notice?", "blocks": [
+      ["p", "If you have questions or comments about this notice, you may contact us:"],
+      ["p", "**Email:** privacy@page234.com\n**Mail:**\nPage 234 Legal\nPlot 64, IBB Way\nLokoja, Kogi State\nNigeria"]
+    ] },
+    { "title": "15. How Can You Review, Update, or Delete the Data We Collect From You?", "blocks": [
+      ["p", "Based on applicable laws (including the NDPA, GDPR, and CCPA), you may have the right to request access to, correction of, or deletion of your personal information."],
+      ["p", "**To exercise your rights:**"],
+      ["ol", ["**Self-service:** Log into your account and go to Account Settings", "**Email request:** Send a request to **privacy@page234.com**"]],
+      ["p", "We will respond to all legitimate requests within **30 days** (or as required by applicable law)."]
+    ] }
+  ],
+  "terms": [
+    { "title": "", "blocks": [
+      ["p", "**Last updated:** [date to be added]"]
+    ] },
+    { "title": "AGREEMENT TO OUR LEGAL TERMS", "blocks": [
+      ["p", "We are **Page 234** (\"Company,\" \"we,\" \"us,\" or \"our\"), a company duly incorporated under the laws of the Federal Republic of Nigeria."],
+      ["p", "We operate:"],
+      ["ol", ["Our website at **www.page234.com** (the \"Site\")", "Our mobile application **Page 234** (the \"App\")", "Any other related products and services that refer or link to these legal terms (collectively, the \"Services\")"]],
+      ["p", "You can contact us by email at **legal@page234.com** or by mail at **Plot 64, IBB Way, Lokoja, Kogi State, Nigeria**."],
+      ["p", "These Legal Terms constitute a legally binding agreement made between you (\"you,\" \"your\") and Page 234 concerning your access to and use of the Services. By accessing or using the Services, you confirm that you have read, understood, and agreed to be bound by all of these Legal Terms."],
+      ["p", "**IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND MUST DISCONTINUE USE IMMEDIATELY.**"],
+      ["p", "We will provide you with advance notice of any material changes to these Legal Terms. The amended terms will become effective upon posting on the Site or App. By continuing to use the Services after the effective date, you agree to be bound by the modified terms."],
+      ["p", "Users who are minors in their jurisdiction (generally under 18) must have the permission of, and be directly supervised by, a parent or guardian. If you are a minor, your parent or guardian must read and agree to these Legal Terms before you use the Services."],
+      ["p", "We recommend that you print a copy of these Legal Terms for your records."]
+    ] },
+    { "title": "TABLE OF CONTENTS", "blocks": [
+      ["ol", ["Our Services", "Mobile Application License (EULA Provisions)", "Intellectual Property Rights", "User Representations", "Prohibited Activities", "User-Generated Contributions", "Contribution License", "Moderation and Enforcement", "Privacy Policy", "Term and Termination", "Modifications and Interruptions", "Governing Law", "Dispute Resolution", "Corrections", "Disclaimer", "Limitation of Liability", "Indemnification", "User Data", "Electronic Communications", "Miscellaneous", "Contact Us"]]
+    ] },
+    { "title": "1. OUR SERVICES", "blocks": [
+      ["p", "Page 234 is a digital discussion and community platform for readers, book lovers, publishers, and bookstores to engage in structured conversations about books and reading culture."],
+      ["p", "The Services allow users to:"],
+      ["ol", ["Create and participate in discussion spaces (\"Chatrooms\")", "Post comments and replies", "Follow publishers and bookstores", "Subscribe to premium channels (where available)"]],
+      ["p", "The Services are **not** a platform for unauthorized distribution, storage, or sharing of copyrighted literary works. File uploads (PDF, EPUB, etc.) are strictly prohibited."],
+      ["p", "The information provided through the Services is not intended for distribution to any person or entity in any jurisdiction where such distribution would be contrary to law. Persons who access the Services from other locations do so on their own initiative and are solely responsible for compliance with local laws."]
+    ] },
+    { "title": "2. MOBILE APPLICATION LICENSE (EULA PROVISIONS)", "blocks": [
+      ["h", "2.1 License Grant"],
+      ["p", "Subject to your compliance with these Legal Terms, we grant you a limited, non-exclusive, non-transferable, revocable license to:"],
+      ["ol", ["Download and install the Page 234 App on any mobile device that you own or control", "Access and use the App solely for your personal, non-commercial use"]],
+      ["h", "2.2 App Store Disclaimer"],
+      ["p", "You acknowledge and agree that:"],
+      ["ol", ["The Apple App Store and Google Play Store (the \"App Stores\") are not parties to this license agreement", "The App Stores have no obligation to provide any maintenance or support services for the App", "The App Stores are not responsible for any product claims, warranties, or intellectual property infringement claims relating to the App", "Page 234, not the App Stores, is solely responsible for the App and its content"]],
+      ["h", "2.3 Third-Party Beneficiary"],
+      ["p", "Apple Inc. and Google LLC are third-party beneficiaries of this license agreement. Upon your acceptance of these Legal Terms, they will have the right to enforce these terms against you as a third-party beneficiary."],
+      ["h", "2.4 Export Restrictions"],
+      ["p", "You represent and warrant that you are not:"],
+      ["ol", ["Located in a country subject to a U.S. government embargo", "Listed on any U.S. government list of prohibited or restricted parties", "Otherwise restricted from receiving services under applicable export control laws"]],
+      ["h", "2.5 Restrictions"],
+      ["p", "You may not:"],
+      ["ol", ["Copy, modify, or create derivative works of the App", "Reverse engineer, decompile, or disassemble the App", "Remove any proprietary notices from the App", "Use the App in any unlawful manner"]],
+      ["h", "2.6 Updates"],
+      ["p", "We may automatically download and install updates to the App. These updates may add, modify, or remove features. You agree to accept such updates to continue using the App."]
+    ] },
+    { "title": "3. INTELLECTUAL PROPERTY RIGHTS", "blocks": [
+      ["h", "Our Intellectual Property"],
+      ["p", "We are the owner or licensee of all intellectual property rights in our Services, including all source code, databases, functionality, software, website designs, audio, video, text, photographs, graphics, and logos (collectively, the \"Content\")."],
+      ["p", "Our Content is protected by copyright, trademark, and other intellectual property laws."],
+      ["h", "Your Use of Our Services"],
+      ["p", "Subject to your compliance with these Legal Terms, we grant you a non-exclusive, non-transferable, revocable license to:"],
+      ["ol", ["Access the Services", "Download or print a copy of any portion of the Content to which you have properly gained access"]],
+      ["p", "These rights are solely for your personal, non-commercial use."],
+      ["h", "Prohibited Uses of Our Content"],
+      ["p", "Except as expressly permitted, you may not copy, reproduce, aggregate, republish, upload, post, publicly display, encode, translate, transmit, distribute, sell, license, or otherwise exploit any Content for any commercial purpose without our express written permission."],
+      ["p", "Any breach of these Intellectual Property Rights will constitute a material breach of these Legal Terms and your right to use our Services will terminate immediately."],
+      ["h", "Your Submissions"],
+      ["p", "By directly sending us any question, comment, suggestion, idea, feedback, or other information about the Services (\"Submissions\"), you agree to assign to us all intellectual property rights in such Submission. We shall own this Submission and may use it for any lawful purpose, without acknowledgment or compensation to you."],
+      ["p", "You are solely responsible for your Submissions and agree to reimburse us for any losses we suffer because of your breach of this section, any third party's intellectual property rights, or applicable law."]
+    ] },
+    { "title": "4. USER REPRESENTATIONS", "blocks": [
+      ["p", "By using the Services, you represent and warrant that:"],
+      ["ol", ["All registration information you submit is true, accurate, current, and complete", "You will maintain the accuracy of such information and update it as necessary", "You have the legal capacity to comply with these Legal Terms", "You are not a minor in your jurisdiction, or if you are a minor, you have obtained parental permission", "You will not access the Services through automated or non-human means (bots, scripts, etc.)", "You will not use the Services for any illegal or unauthorized purpose", "Your use of the Services will not violate any applicable law or regulation"]],
+      ["p", "If you provide any information that is untrue, inaccurate, not current, or incomplete, we have the right to suspend or terminate your account."]
+    ] },
+    { "title": "5. PROHIBITED ACTIVITIES", "blocks": [
+      ["p", "You may not access or use the Services for any purpose other than that for which we make the Services available. As a user, you agree not to:"],
+      ["ol", ["**Upload or share prohibited content:** No PDFs, EPUBs, scanned pages, downloadable copyrighted materials, or pirated content", "**Post excessive text excerpts:** No quoting beyond 50 words or one paragraph per post without proper attribution", "**Post external links:** No external website links except as permitted under our External Link Policy (legitimate ebook retailers, publisher websites)", "**Harass or abuse others:** No harassment, threats, impersonation, or stalking", "**Circumvent security:** No disabling of security features, reverse engineering, or bypassing access restrictions", "**Use automated tools:** No data mining, robots, scraping, or automated account creation", "**Post harmful content:** No viruses, Trojan horses, malware, or spam", "**Violate intellectual property rights:** No infringement of copyrights, trademarks, or other IP rights", "**Impersonate others:** No impersonation of individuals, organizations, authors, publishers, or brands", "**Compete with us:** No use of the Services for any revenue-generating enterprise without authorization"]],
+      ["p", "We reserve the right to terminate your account for any violation of these prohibitions."]
+    ] },
+    { "title": "6. USER-GENERATED CONTRIBUTIONS", "blocks": [
+      ["p", "The Services allow users to create, submit, post, display, and publish content, including text, comments, discussion posts, and other materials (\"Contributions\")."],
+      ["p", "Contributions may be viewable by other users of the Services. Any Contributions you transmit will be treated in accordance with our Privacy Policy."],
+      ["p", "By creating or making available any Contributions, you represent and warrant that:"],
+      ["ol", ["Your Contributions do not infringe any third party's intellectual property rights", "You are the creator and owner of your Contributions or have the necessary licenses", "Your Contributions are not false, inaccurate, or misleading", "Your Contributions are not unsolicited advertising, spam, or mass mailings", "Your Contributions are not obscene, lewd, violent, harassing, defamatory, or otherwise objectionable", "Your Contributions do not violate any applicable law or regulation", "Your Contributions do not violate the privacy or publicity rights of any third party"]],
+      ["p", "**Important:** Any information you post in public discussion spaces is immediately visible to other users and may be indexed by search engines. Private spaces offer limited visibility but are not absolutely confidential."]
+    ] },
+    { "title": "7. CONTRIBUTION LICENSE", "blocks": [
+      ["p", "You retain full ownership of your Contributions. We do not assert any ownership over your content."],
+      ["p", "By posting Contributions, you grant us a worldwide, non-exclusive, royalty-free license to:"],
+      ["ol", ["Host, store, transfer, display, and reproduce your Contributions", "Use your Contributions to operate, improve, and protect the Services"]],
+      ["p", "This license continues even after you stop using the Services, solely to the extent necessary to:"],
+      ["ol", ["Retain archived copies (e.g., for legal compliance)", "Allow other users to continue viewing content you posted in public spaces"]],
+      ["p", "By submitting suggestions or feedback about the Services, you agree that we may use and share such feedback for any purpose without compensation to you."]
+    ] },
+    { "title": "8. MODERATION AND ENFORCEMENT", "blocks": [
+      ["h", "Space-Level Moderation"],
+      ["p", "Each discussion space is moderated by its creator/owner. Moderators may remove posts, remove participants, and restrict participation in their spaces."],
+      ["h", "Platform-Level Oversight"],
+      ["p", "Page 234 administrators retain overriding authority to:"],
+      ["ol", ["Review moderation activity", "Remove prohibited content", "Suspend or terminate spaces or accounts violating platform policy"]],
+      ["h", "Our Enforcement Rights"],
+      ["p", "We reserve the right to:"],
+      ["ol", ["Monitor the Services for violations of these Legal Terms", "Take legal action against anyone who violates these terms", "Remove or disable any content at our sole discretion", "Suspend or terminate accounts without notice for any reason"]]
+    ] },
+    { "title": "9. PRIVACY POLICY", "blocks": [
+      ["p", "We care about data privacy and security. Please review our **Privacy Policy**, which is incorporated into these Legal Terms. By using the Services, you agree to be bound by our Privacy Policy."],
+      ["p", "The Services are hosted in **Nigeria**. If you access the Services from another region, you consent to the transfer of your data to Nigeria."]
+    ] },
+    { "title": "10. TERM AND TERMINATION", "blocks": [
+      ["p", "These Legal Terms remain in full force and effect while you use the Services."],
+      ["p", "**Without limiting any other provision**, we reserve the right to, in our sole discretion and without notice or liability, deny access to and use of the Services to any person for any reason, including breach of these Legal Terms."],
+      ["p", "We may terminate your account at any time, without warning, in our sole discretion."],
+      ["p", "If we terminate or suspend your account:"],
+      ["ol", ["You are prohibited from creating a new account under any name", "We reserve the right to take legal action, including civil, criminal, or injunctive remedies"]]
+    ] },
+    { "title": "11. MODIFICATIONS AND INTERRUPTIONS", "blocks": [
+      ["p", "We reserve the right to change, modify, or remove the contents of the Services at any time without notice. We are not obligated to update any information."],
+      ["p", "We cannot guarantee the Services will be available at all times. We may experience hardware, software, or maintenance issues resulting in interruptions. You agree that we have no liability for any loss, damage, or inconvenience caused by your inability to access the Services during any interruption."]
+    ] },
+    { "title": "12. GOVERNING LAW", "blocks": [
+      ["p", "These Legal Terms and your use of the Services are governed by and construed in accordance with the laws of the **Federal Republic of Nigeria**, without regard to its conflict of law principles."]
+    ] },
+    { "title": "13. DISPUTE RESOLUTION", "blocks": [
+      ["p", "Any legal action arising out of these Legal Terms shall be commenced in the courts of **Lagos State, Nigeria**. The Parties hereby consent to the jurisdiction of such courts and waive any defense of lack of personal jurisdiction or __forum non conveniens__."],
+      ["p", "**For disputes involving copyright:** Please follow the takedown and counter-notice procedures in our Copyright Compliance Framework."],
+      ["p", "**For small claims:** You may bring an action in your local small claims court if the dispute qualifies, provided you notify us in advance."],
+      ["p", "**Mandatory Arbitration (Nigeria users):** For Nigerian users, any dispute not resolved through good-faith negotiation within 30 days shall be referred to binding arbitration in **Owerri, Imo State, Nigeria**, in accordance with the Arbitration and Mediation Act 2023."]
+    ] },
+    { "title": "14. CORRECTIONS", "blocks": [
+      ["p", "There may be information on the Services that contains typographical errors, inaccuracies, or omissions. We reserve the right to correct any errors, inaccuracies, or omissions and to change or update information at any time without prior notice."]
+    ] },
+    { "title": "15. DISCLAIMER", "blocks": [
+      ["p", "**THE SERVICES ARE PROVIDED ON AN \"AS IS\" AND \"AS AVAILABLE\" BASIS. YOUR USE OF THE SERVICES IS AT YOUR SOLE RISK.**"],
+      ["p", "TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT."],
+      ["p", "WE MAKE NO WARRANTIES ABOUT THE ACCURACY OR COMPLETENESS OF THE SERVICES' CONTENT. WE ASSUME NO LIABILITY FOR:"],
+      ["ol", ["Errors, mistakes, or inaccuracies of content", "Personal injury or property damage resulting from your use of the Services", "Unauthorized access to or use of our secure servers", "Interruptions or cessation of transmission to or from the Services", "Bugs, viruses, or other harmful components transmitted through the Services"]],
+      ["p", "WE DO NOT WARRANT, ENDORSE, OR ASSUME RESPONSIBILITY FOR ANY PRODUCT OR SERVICE ADVERTISED OR OFFERED BY A THIRD PARTY THROUGH THE SERVICES."]
+    ] },
+    { "title": "16. LIMITATION OF LIABILITY", "blocks": [
+      ["p", "**TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL PAGE 234 OR ITS DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.**"],
+      ["p", "Our total liability to you for any cause whatsoever shall be limited to the amount you have paid to us (if any) in the past three months, or **one hundred Nigerian Naira (NGN 100)**, whichever is greater."],
+      ["p", "Some jurisdictions do not allow certain limitations of liability. In those jurisdictions, this disclaimer applies only to the extent permitted by law. Your mandatory consumer rights are not affected."]
+    ] },
+    { "title": "17. INDEMNIFICATION", "blocks": [
+      ["p", "You agree to defend, indemnify, and hold harmless Page 234 and its officers, directors, employees, agents, and affiliates from any loss, damage, liability, claim, or demand, including reasonable attorneys' fees, arising out of:"],
+      ["ol", ["Your use of the Services", "Your breach of these Legal Terms", "Any breach of your representations and warranties", "Your violation of any third party's rights (including intellectual property rights)", "Any harmful act toward another user"]],
+      ["p", "We reserve the right to assume the exclusive defense of any matter for which you are required to indemnify us, and you agree to cooperate with our defense."]
+    ] },
+    { "title": "18. USER DATA", "blocks": [
+      ["p", "We maintain certain data that you transmit to the Services for operational purposes. Although we perform regular backups, you are solely responsible for all data you transmit. We have no liability to you for any loss or corruption of data."]
+    ] },
+    { "title": "19. ELECTRONIC COMMUNICATIONS", "blocks": [
+      ["p", "Visiting the Services, sending us emails, and completing online forms constitute electronic communications. You consent to receive electronic communications from us (emails, in-app notifications, etc.) and agree that such communications satisfy any legal requirement that they be in writing."],
+      ["p", "You agree to the use of electronic signatures, contracts, and records, and waive any requirement for original signatures or non-electronic records where permitted by law."]
+    ] },
+    { "title": "20. MISCELLANEOUS", "blocks": [
+      ["p", "**Entire Agreement:** These Legal Terms and any policies referenced herein constitute the entire agreement between you and us."],
+      ["p", "**Waiver:** Our failure to exercise or enforce any right or provision shall not operate as a waiver."],
+      ["p", "**Severability:** If any provision is found to be unlawful, void, or unenforceable, that provision is deemed severable and does not affect the validity of the remaining provisions."],
+      ["p", "**No Agency:** No joint venture, partnership, employment, or agency relationship exists between you and us."],
+      ["p", "**No Construction Against Drafter:** These Legal Terms shall not be construed against us because we drafted them."],
+      ["p", "**Assignment:** We may assign our rights and obligations at any time without notice."],
+      ["p", "**Force Majeure:** We shall not be liable for any delay or failure to act caused by causes beyond our reasonable control."]
+    ] },
+    { "title": "21. CONTACT US", "blocks": [
+      ["p", "In order to resolve a complaint regarding the Services or to receive further information, please contact us:"],
+      ["p", "**Email:** legal@page234.com\n**Copyright complaints:** copyright@page234.com\n**Privacy inquiries:** privacy@page234.com\n**Mail:**\nPage 234 Legal\nPlot 64, IBB Way\nLokoja, Kogi State\nNigeria"]
+    ] }
+  ],
+  "governance": [
+    { "title": "1. Purpose of the Platform", "blocks": [
+      ["p", "Page 234 is a digital discussion and community platform designed for readers, book lovers, publishers, and bookstores to engage in structured conversations centered around books and reading culture."],
+      ["p", "The platform exists to facilitate:"],
+      ["ol", ["Book discussions and literary analysis", "Community interaction among readers", "Reader engagement with authors and publishers", "Publisher and bookstore participation through branded channels", "User-created discussion spaces for book clubs and reading groups"]],
+      ["p", "**Page 234 is not a platform for the unauthorized distribution, storage, or sharing of copyrighted literary works.** The platform does not permit file sharing, document hosting, or any activity that would substitute for the purchase or lawful access of books."]
+    ] },
+    { "title": "2. Core Platform Structure", "blocks": [
+      ["p", "The platform shall operate primarily through:"],
+      ["ol", ["User accounts", "Public and private discussion spaces (\"Chatrooms\" or \"Spaces\")", "User-generated discussion threads and comments", "Subscription-based publisher and bookstore channels"]],
+      ["p", "Users may:"],
+      ["ol", ["Create discussion spaces", "Invite other users into spaces", "Participate in discussions", "Moderate spaces they create"]]
+    ] },
+    { "title": "3. Content & Media Restrictions", "blocks": [
+      ["p", "To eliminate the risk of copyright infringement and maintain platform integrity, **users shall NOT be permitted to**:"],
+      ["ol", ["Upload PDF files", "Upload EPUB files", "Upload scanned books or pages", "Upload downloadable copyrighted materials of any kind", "Share pirated literary content or links to pirate sites", "Post external website links (except as provided in Section 9 below)"]],
+      ["p", "**The platform is discussion-focused and not intended for file hosting, document storage, or content distribution.**"],
+      ["h", "Text Excerpt Policy"],
+      ["p", "Users may quote brief excerpts from books for the purpose of criticism, review, or discussion, provided:"],
+      ["ol", ["Such excerpts do not exceed ‘**50 words’ or one (1) paragraph** per post, whichever is shorter", "Users must clearly attribute the source, including the **book title and author name**", "Quotes must serve a genuine discussion purpose and not function as a substitute for reading the original work"]],
+      ["p", "**Quoting substantial portions of a book that would serve as a substitute for the original work is strictly prohibited.** Users who repeatedly post excessive excerpts may have their accounts suspended or terminated."]
+    ] },
+    { "title": "4. User-Generated Content Policy", "blocks": [
+      ["p", "Users are solely responsible for the content they post within discussion spaces, threads, and comments."],
+      ["p", "By using the platform, users agree that they will **not**:"],
+      ["ol", ["Infringe copyright or intellectual property rights", "Post unlawful, defamatory, or abusive material", "Share unauthorized copies of books, substantial excerpts, or literary content", "Harass, threaten, impersonate, or stalk others", "Use the platform for spam, fraudulent activity, or commercial solicitation (unless a verified publisher account)", "Share account credentials or provide unauthorized access to private discussion spaces", "Use the platform to circumvent any technological protection measures"]],
+      ["h", "Fair Dealing / Fair Use Acknowledgment"],
+      ["p", "Nothing in this policy prevents users from exercising their rights of **fair dealing** under the Nigerian Copyright Act 2022 (or equivalent fair use provisions in other jurisdictions), including the quotation of short excerpts for the purpose of criticism or review, provided proper attribution is given. However, fair dealing is a legal defense, not a license to reproduce substantial portions of copyrighted works."],
+      ["h", "Platform Enforcement Rights"],
+      ["p", "Page 234 reserves the right, in its sole discretion, to:"],
+      ["ol", ["Remove or edit content", "Suspend or terminate accounts", "Restrict access to specific spaces or features", "Remove discussion spaces where violations occur", "Take any other action reasonably necessary to protect the platform, its users, or its legal position"]]
+    ] },
+    { "title": "5. Copyright Compliance & Takedown Procedure.", "blocks": [
+      ["p", "Page 234 operates as a user-generated discussion platform and maintains a full copyright compliance policy designed to qualify for safe harbor protection under applicable laws, including the Nigerian Copyright Act 2022 and the United States Digital Millennium Copyright Act (DMCA)."],
+      ["h", "Designated Copyright Agent"],
+      ["p", "All copyright infringement complaints must be submitted exclusively to:"],
+      ["p", "**Designated Copyright Agent:** Legal Compliance Department\n**Email:** copyright@page234.com\n**Mailing Address:** Page 234 Legal, Plot 64, IBB Way, Lokoja, Kogi State, Nigeria"],
+      ["p", "__Notices sent to any other address, social media account, or individual employee will not be considered valid.__"],
+      ["h", "Requirements for a Valid Takedown Notice"],
+      ["p", "A valid copyright infringement notice must include:"],
+      ["ol", ["The physical or electronic signature of the copyright owner or authorized representative", "Identification of the copyrighted work allegedly infringed", "Identification of the specific material claimed to be infringing (including URLs or space identifiers)", "Contact information of the complaining party (address, email, phone number)", "A statement of good faith belief that use is not authorized by the copyright owner", "A statement under penalty of perjury that the information is accurate and the complainant is authorized"]],
+      ["h", "Response to Valid Notices"],
+      ["p", "Upon receipt of a valid notice, Page 234 shall:"],
+      ["ol", ["Promptly remove or disable access to the identified material (typically within 2–5 business days)", "Notify the user who posted the material", "Record the notice in internal compliance logs"]],
+      ["h", "Counter-Notice Procedure"],
+      ["p", "If a user believes their content was removed in error or as a result of misidentification, they may submit a **counter-notice** containing:"],
+      ["ol", ["The user's physical or electronic signature", "Identification of the material removed and its former location", "A statement under penalty of perjury that the user has a good faith belief the material was removed in error", "The user's name, address, and email address", "Consent to the jurisdiction of Nigerian courts or the user's local jurisdiction if outside Nigeria."]],
+      ["p", "Upon receipt of a valid counter-notice, Page 234 shall:"],
+      ["ol", ["Forward a copy to the original complainant", "Wait 10–14 business days for the complainant to file a court action", "If no court action is filed, restore the removed content"]],
+      ["h", "Repeat Infringer Policy"],
+      ["p", "Page 234 maintains a strict **repeat infringer policy**:"],
+      ["ol", ["Internal records of all copyright infringement notices and account actions shall be maintained", "Users who accumulate **three (3) or more valid copyright strikes** within any twelve (12) month period shall have their accounts **permanently terminated**", "Users whose accounts are terminated for repeat infringement may not create new accounts without express written permission", "Page 234 reserves the right to terminate accounts at any time for egregious or intentional infringement, even on the first violation"]]
+    ] },
+    { "title": "6. Moderation Structure", "blocks": [
+      ["h", "Space-Level Moderation"],
+      ["p", "Each discussion space shall be moderated by its creator/owner. Moderators may:"],
+      ["ol", ["Remove posts and comments", "Remove or ban participants from their space", "Restrict participation within their spaces", "Set space-specific rules consistent with platform policies"]],
+      ["h", "Platform-Level Oversight"],
+      ["p", "Page 234 administrators retain overriding authority to:"],
+      ["ol", ["Review moderation activity for abuse", "Remove prohibited content directly", "Suspend or terminate spaces or accounts violating platform policy", "Override or remove moderators who fail to enforce platform rules"]],
+      ["h", "Moderator Liability Protection"],
+      ["p", "Moderators acting in good faith and consistent with platform policies shall not be personally liable for user-generated content within their spaces. Page 234 assumes primary responsibility for platform-level compliance."]
+    ] },
+    { "title": "7. Public & Private Spaces", "blocks": [
+      ["p", "The platform supports:"],
+      ["ol", ["**Public discussion spaces** that is visible to all users, searchable, and accessible without invitation", "**Private discussion spaces** that is accessible only by invitation or approval from the space owner"]],
+      ["p", "Users shall be clearly informed of the visibility status of any space before participating."],
+      ["h", "Private Spaces and Copyright"],
+      ["p", "Private spaces remain subject to all platform copyright policies. The existence of privacy restrictions does not create an exception to copyright rules. Page 234 may access and review private spaces when reasonably necessary to investigate copyright complaints or enforce platform policies."]
+    ] },
+    { "title": "8. Username & Identity Policy", "blocks": [
+      ["p", "Users may select self-defined usernames, provided such usernames:"],
+      ["ol", ["Do not impersonate individuals, organizations, authors, publishers, or brands", "Are not offensive, harassing, or unlawful", "Do not violate intellectual property rights (e.g., using a trademarked book title as a username without authorization)"]],
+      ["p", "Page 234 reserves the right to require username modification or to rename accounts where violations occur. Accounts using fraudulent or impersonating usernames may be immediately terminated."]
+    ] },
+    { "title": "9. External Link Policy", "blocks": [
+      ["p", "To reduce spam, malicious activity, and unauthorized content distribution, users shall not be permitted to post external website links within discussions or profiles, **except**:"],
+      ["ol", ["Links to legitimate commercial ebook retailers (e.g., Amazon, Apple Books, OkadaBooks, RovingHeights, Google Books)", "Links to publisher websites", "Links to author websites (where the author is the subject of discussion)", "Links to library catalogues or academic databases"]],
+      ["p", "**Prohibited links include:**"],
+      ["ol", ["Pirate sites or unauthorized book download sites", "File-sharing or torrent sites", "Affiliate links (except for verified publisher accounts)", "Shortened URLs or link redirectors", "Any link that directs to infringing content"]],
+      ["p", "Verified publisher, bookstore, and authorized commercial accounts may include links to their own legitimate storefronts under controlled policies. Page 234 reserves the right to revoke linking privileges for any account that abuses this exception."]
+    ] },
+    { "title": "10. Publisher & Bookstore Participation", "blocks": [
+      ["p", "Publishers, bookstores, and approved commercial participants shall operate through subscription-based **\"Channels\"** or verified commercial accounts."],
+      ["p", "Such accounts may:"],
+      ["ol", ["Promote books and reading-related products (legitimate commercial activity)", "Participate in public discussions", "Operate branded discussion spaces", "Include limited external links to their legitimate storefronts"]],
+      ["p", "Commercial participants remain subject to:"],
+      ["ol", ["All platform conduct rules", "Content moderation policies", "Intellectual property compliance requirements", "Prohibition on posting or promoting infringing material"]],
+      ["p", "Publishers and authors may, at their discretion, allow discussion of their works and may submit takedown notices for any infringing content. However, legitimate fair dealing criticism and review shall not be removed solely at the request of a publisher unless it otherwise violates platform policy."]
+    ] },
+    { "title": "11. International User Support", "blocks": [
+      ["p", "Page 234 intends to support users globally through availability on:"],
+      ["ol", ["Google Play Store", "Apple App Store", "Web platforms (desktop and mobile browsers)"]],
+      ["p", "Users from all supported regions remain subject to the platform’s **Terms of Service**, **Community Guidelines**, and this **Copyright Compliance Framework**. Users outside Nigeria are also responsible for complying with their local laws."]
+    ] },
+    { "title": "12. Platform Rights & Enforcement", "blocks": [
+      ["p", "Page 234 reserves the unconditional right to:"],
+      ["ol", ["Remove any content, at any time, for any reason or no reason", "Restrict, suspend, or terminate any account", "Suspend or delete discussion spaces", "Modify platform rules and policies (with reasonable notice where practicable)"]],
+      ["p", "These rights may be exercised to:"],
+      ["ol", ["Protect users from harm", "Maintain legal and regulatory compliance", "Preserve platform integrity and safety", "Reduce legal risk to the company"]],
+      ["p", "No user has a vested right to continued access to the platform. Page 234 shall not be liable for any removal, suspension, or termination undertaken in good faith."]
+    ] },
+    { "title": "13. Internal Record Keeping & Compliance Logs", "blocks": [
+      ["p", "To support the repeat infringer policy and demonstrate good faith compliance, Page 234 shall maintain:"],
+      ["ol", ["A secure internal log of all copyright takedown notices received", "Records of actions taken (removal, restoration, counter-notices)", "A user strike log linking violations to specific accounts", "Records of account terminations for repeat infringement"]],
+      ["p", "These records shall be retained for a minimum of **three (3) years** from the date of each notice. Records may be used to defend the platform in any legal proceeding."]
+    ] },
+    { "title": "14. Future Legal Documents Derived From This Framework", "blocks": [
+      ["p", "This framework shall serve as the foundation for the following legal documents, which shall be drafted in alignment with these principles:"],
+      ["ol", ["**Terms of Service (ToS)**", "**Privacy Policy** (compliant with Nigeria Data Protection Act 2023)", "**Community Guidelines**", "**Copyright / DMCA Policy** (incorporating notice and counter-notice procedures)", "**Subscription Terms** for premium users and publisher channels", "**Moderator Guidelines**", "**Publisher & Bookstore Channel Agreements**"]]
+    ] },
+    { "title": "15. Core Legal Positioning Statement", "blocks": [
+      ["p", "Page 234 is a discussion and community platform focused on reader engagement, literary conversation, and book culture. The platform does not permit unauthorized file sharing, document distribution, or any activity that substitutes for the purchase or lawful access of copyrighted literary works."],
+      ["p", "Page 234 operates in good faith to:"],
+      ["ol", ["Comply with the Nigerian Copyright Act 2022", "Qualify for safe harbor protection under applicable laws", "Respect the intellectual property rights of authors and publishers", "Foster a legitimate, lawful community for book lovers"]],
+      ["p", "The platform is not a piracy tool, file host, or infringing content repository. Any user attempting to use Page 234 for infringing purposes violates these policies and risks immediate account termination."]
+    ] }
+  ]
+}

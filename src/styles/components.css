@@ -218,3 +218,14 @@
 }
 .theme-dark .shimmer-sweep { background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.06) 50%, rgba(255, 255, 255, 0) 100%); }
 @keyframes sweep { from { left: -160px; } to { left: 100%; } }
+
+/* ——— Legal documents ——— */
+.legal p { white-space: pre-line; overflow-wrap: anywhere; }
+.legal b { font-weight: 600; color: var(--text-primary); }
+.legal h3 { margin: 0; }
+.legal ol, .legal ul { margin: 0; padding-left: 19.5px; overflow-wrap: anywhere; }
+.legal .ol { list-style: decimal; }
+.legal .ul { list-style: disc; }
+.legal .al { list-style: lower-alpha; padding-left: 39px; }
+.legal .long { padding-left: 28px; }
+.legal .lead::marker { font-weight: 600; color: var(--text-primary); }

@@ -14,7 +14,7 @@ import { ClubInfo, ManageMembers, MemberSearch, InvitePeople, EditClub } from '.
 import { CreateClub, CreatedInvite } from './create';
 import {
   Profile, EditProfile, NotificationPrefs, PendingRequests, EditInterests, Appearance, AccountSettings, ChangePassword, NewPassword,
-  DeleteAccount, DeleteConfirm, About, ContentRules, Terms, Privacy, ContactSupport,
+  DeleteAccount, DeleteConfirm, About, ContentRules, Terms, Privacy, Disclaimer, Governance, ContactSupport,
 } from './profile';
 import { Plans, WhatsIncluded } from './plans';
 import { KeepActive, LockScreen, AndroidShade } from './misc';
@@ -66,6 +66,8 @@ export const SCREENS: Record<string, ComponentType<{ params: Params }>> = {
   'content-rules': ContentRules,
   terms: Terms,
   privacy: Privacy,
+  disclaimer: Disclaimer,
+  governance: Governance,
   'contact-support': ContactSupport,
   plans: Plans,
   'whats-included': WhatsIncluded,
