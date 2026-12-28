@@ -84,9 +84,10 @@ export const CATALOG: CatalogSection[] = [
     title: '02 · Sign up',
     items: [
       { id: '358:2911', title: 'Sign up', go: signedOut([['onboarding'], ['signup']]) },
-      { id: '495:6369', title: 'Sign up — check your details', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example', pw: 'abcde', err: { email: 'format', pw: true } }]]), hint: 'Submit an incomplete email and a short password' },
-      { id: '495:6464', title: 'Sign up — email already used', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example.com', pw: 'bookclub24', err: { email: 'used' } }]]), hint: 'Sign up with samuel@example.com' },
-      { id: '495:6554', title: 'Sign up — no connection', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example.com', pw: 'bookclub24', toast: true }]]), hint: 'Create an account while your device is offline' },
+      { id: '1245:14067', title: 'Sign up — terms accepted', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example.com', pw: 'bookclub24', agreed: true }]]), hint: 'Tick “I agree to the Terms and Privacy Policy”' },
+      { id: '495:6369', title: 'Sign up — check your details', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example', pw: 'abcde', agreed: true, err: { email: 'format', pw: true } }]]), hint: 'Submit an incomplete email and a short password' },
+      { id: '495:6464', title: 'Sign up — email already used', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example.com', pw: 'bookclub24', agreed: true, err: { email: 'used' } }]]), hint: 'Sign up with samuel@example.com' },
+      { id: '495:6554', title: 'Sign up — no connection', go: signedOut([['onboarding'], ['signup', { email: 'samuel@example.com', pw: 'bookclub24', agreed: true, toast: true }]]), hint: 'Create an account while your device is offline' },
       { id: '373:2849', title: 'Verify email', go: signedOut([['onboarding'], ['signup'], ['verify', { email: 'samuel@example.com', code: '472' }]]), hint: 'Any 5-digit code works' },
       { id: '495:6833', title: 'Verify email — wrong code', go: signedOut([['onboarding'], ['signup'], ['verify', { email: 'samuel@example.com', code: '47291', state: 'wrong' }]]), hint: 'Enter 47291' },
       { id: '495:6894', title: 'Verify email — code expired', go: signedOut([['onboarding'], ['signup'], ['verify', { email: 'samuel@example.com', code: '47291', state: 'expired' }]]), hint: 'Verify after the resend timer runs out' },

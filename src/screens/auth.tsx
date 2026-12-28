@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { nav, type Params } from '../lib/nav';
 import { AppBar, PinnedFooter } from '../components/ui/nav';
-import { Button, Chip, ClubAvatar, OnboardingProgress, SocialButton } from '../components/ui/core';
+import { Button, Checkbox, Chip, ClubAvatar, OnboardingProgress, SocialButton } from '../components/ui/core';
 import { TextField } from '../components/ui/inputs';
 import { Icon } from '../components/Icon';
 import { app, useApp } from '../data/app';
@@ -52,6 +52,7 @@ export function SignUp({ params }: { params: Params }) {
   const [email, setEmail] = useState((params.email as string) ?? '');
   const [pw, setPw] = useState((params.pw as string) ?? '');
   const [err, setErr] = useState<{ email?: 'format' | 'used'; pw?: boolean }>((params.err as never) ?? {});
+  const [agreed, setAgreed] = useState(!!params.agreed);
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
@@ -60,7 +61,11 @@ export function SignUp({ params }: { params: Params }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  // Unticking also drops a pending "Try again", which would otherwise submit without consent.
+  const toggleAgreed = () => { if (agreed) app.hideToast(); setAgreed(!agreed); };
+
   function submit() {
+    if (!agreed) return;
     const e: typeof err = {};
     if (!isEmail(email)) e.email = 'format';
     else if (email.trim().toLowerCase() === EXISTING_EMAIL || app.get().accounts[email.trim().toLowerCase()] || DEMO_ACCOUNTS[email.trim().toLowerCase()]) e.email = 'used';
@@ -94,7 +99,7 @@ export function SignUp({ params }: { params: Params }) {
           state={err.email ? 'error' : 'default'}
           helper={err.email === 'format' ? 'Enter a full email address, like name@example.com.' : err.email === 'used' ? (
             <>There’s already an account with this email. <Link size={12} onClick={() => nav.replace('login', { email: email.trim() })}>Log in instead</Link></>
-          ) : undefined}
+          ) : '\u00a0' /* keeps the helper line's height, as in Figma */}
         />
         <TextField
           label="Password" type="password" reveal value={pw} placeholder="At least 8 characters"
@@ -104,11 +109,14 @@ export function SignUp({ params }: { params: Params }) {
           onEnter={submit}
         />
       </div>
-      <Button full loading={busy} onClick={submit}>Create account</Button>
-      <div className="col" style={{ paddingTop: 4, gap: 16 }}>
-        <p className="t-caption c-tertiary tc">
-          By continuing you agree to the <button className="c-link" onClick={() => nav.push('terms')}>Terms</button> and <button className="c-link" onClick={() => nav.push('privacy')}>Privacy Policy</button>.
+      <div className="row" style={{ padding: '8px 0', gap: 12 }}>
+        <button role="checkbox" aria-checked={agreed} aria-labelledby="signup-terms" style={{ display: 'flex' }} onClick={toggleAgreed}><Checkbox on={agreed} /></button>
+        <p id="signup-terms" className="t-body c-primary grow">
+          <span className="tap" onClick={toggleAgreed}>I agree to the </span><button className="c-link" onClick={() => nav.push('terms')}>Terms</button> and <button className="c-link" onClick={() => nav.push('privacy')}>Privacy Policy</button>
         </p>
+      </div>
+      <Button full loading={busy} disabled={!agreed} onClick={submit}>Create account</Button>
+      <div className="col" style={{ paddingTop: 4 }}>
         <p className="t-body-s c-secondary tc">Have an account? <Link onClick={() => nav.replace('login')}>Log in</Link></p>
       </div>
       {offline && null}
