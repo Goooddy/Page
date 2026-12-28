@@ -1,7 +1,7 @@
 {
   "disclaimer": [
     { "title": "", "blocks": [
-      ["p", "**Last updated:** [date to be added]"],
+      ["p", "**Last updated:** 2 February 2026"],
       ["p", "**Website:** www.page234.com (the \"Site\")\n**Mobile Application:** Page 234 (the \"App\")"]
     ] },
     { "title": "1. GENERAL INFORMATION DISCLAIMER", "blocks": [
@@ -65,7 +65,7 @@
   ],
   "privacy": [
     { "title": "", "blocks": [
-      ["p", "**Last updated:** [date to be added]"],
+      ["p", "**Last updated:** 2 June 2026"],
       ["p", "**Email:** privacy@page234.com\n**Mailing Address:** Page 234 Legal, Plot 64, IBB Way, Lokoja, Kogi State, Nigeria"]
     ] },
     { "title": "Introduction", "blocks": [
